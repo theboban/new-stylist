@@ -7,11 +7,7 @@ const HeroSection = () => {
     <section className="relative min-h-screen flex items-center overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0">
-        <img
-          src={heroBride}
-          alt="Свадебный образ невесты"
-          className="w-full h-full object-cover"
-        />
+        <img src={heroBride} alt="Свадебный образ невесты" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-foreground/60 via-foreground/30 to-transparent" />
       </div>
 
@@ -43,6 +39,7 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-6">
         <div className="max-w-2xl">
           <motion.p
+            style="color: #fff"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
