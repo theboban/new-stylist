@@ -39,11 +39,10 @@ const HeroSection = () => {
       <div className="relative z-10 container mx-auto px-6">
         <div className="max-w-2xl">
           <motion.p
-            style="color: #fff"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-primary-foreground/80 font-body text-sm uppercase tracking-[0.3em] mb-6"
+            className="text-primary font-body text-sm uppercase tracking-[0.3em] mb-6"
           >
             Свадебный стилист
           </motion.p>
